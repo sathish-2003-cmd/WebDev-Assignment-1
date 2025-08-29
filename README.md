@@ -48,7 +48,7 @@ weather_pro/
 3.Start the development server:
   npm run dev
   
-5.Open in browser:
+4.Open in browser:
   http://localhost:5173
 
 
